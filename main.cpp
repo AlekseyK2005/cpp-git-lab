@@ -9,5 +9,8 @@ int main() {
     long long sum = 1LL * a + b;
     cout << "Сумма: " << sum << endl;
 
+    long long product = 1LL * a * b;
+    cout << "Произведение: " << product << endl;
+
     return 0;
 }
